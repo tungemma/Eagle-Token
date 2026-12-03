@@ -478,12 +478,17 @@
 <script src="/config.js"></script>
 <script src="/shared.js"></script>
 <script src="app.js"></script>
-  <script>
+    <script>
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
         navigator.serviceWorker.register("/sw.js").catch(console.warn);
       });
     }
+  </script>
+
+  <!-- Adsterra Advertising -->
+  <script data-cfasync="false"
+    src="https://bauval.org/14/e5266d3ab702cc18ee76a0d9786a7460">
   </script>
 </body>
 </html>
